@@ -7,3 +7,11 @@ Each of the required components of task **Project Part 2** can be found in /doc/
 
 # Meeting notes
 **Meeting notes** can be found in our [Notion](https://www.notion.so/c845613366624d38830f32ef5bb9a8e7) workspace.
+
+# Story Size Legend
+We use the Fibonacci scale to indicate how long a user story will take to complete. Our general guidelines will be:
+0,1 - Indicate that a story will take minimal time to complete, roughly 1-2 hours.
+2 - Indicates that a story will take a small amount of time to complete, roughly 3-5 hours.
+3 - Indicates that a story will take a generous amount of time to complete, roughly 12-15 hours.
+5 - Indicates that a story will take a large amount of time to complete, roughly 1-2 days.
+8 - Indicates that a story will take a very large amount of time to complete, roughly 4-5 days.
