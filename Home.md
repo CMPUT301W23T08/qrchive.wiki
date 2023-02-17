@@ -4,6 +4,7 @@
 Each of the required components of task **Project Part 2** can be found in /doc/
 * [Storyboard](https://www.figma.com/file/KTrZvIvyHgFoYMjpQms1kb/QRCHIVE-StoryBoard?node-id=0%3A1&t=UtAf6KSo7qu2tTcb-0)
 * [CRC Mockup](https://docs.google.com/document/d/1pWi90GPNuV2J_AWdoGEnhKZK42QXKOb5dPAXa_aNTVQ/edit)
+* [Informal UML for prototyping](https://lucid.app/lucidchart/fb8ae531-ce16-401e-aa8f-0482d6cf4eef/edit?viewport_loc=199%2C-116%2C1393%2C712%2C0_0&invitationId=inv_dff693ec-80a2-4e3f-b981-1e07c0cf7721)
 
 # Meeting notes
 **Meeting notes** can be found in our [Notion](https://www.notion.so/c845613366624d38830f32ef5bb9a8e7) workspace.
