@@ -4,7 +4,7 @@
 Each of the required components of task **Project Part 2** can be found in /doc/
 * [Storyboard](https://www.figma.com/file/KTrZvIvyHgFoYMjpQms1kb/QRCHIVE-StoryBoard?node-id=0%3A1&t=UtAf6KSo7qu2tTcb-0)
 * [CRC Mockup](https://docs.google.com/document/d/1pWi90GPNuV2J_AWdoGEnhKZK42QXKOb5dPAXa_aNTVQ/edit)
-* [UML Documentation (Open in Draw.io)](https://drive.google.com/file/d/1n2DnjWnY7jO3QdaRpsD9XD7wARb0tFcm/view?usp=sharing)
+* [UML Documentation (Open in Draw.io)](https://drive.google.com/file/d/1n2DnjWnY7jO3QdaRpsD9XD7wARb0tFcm/view?usp=sharing) - can also be found in /doc/
 
 # Meeting notes
 **Meeting notes** can be found in our [Notion](https://toothsome-shadow-6fa.notion.site/Team-Meetings-c301f7bb6b2a479091f82c901ea8705c) workspace.
